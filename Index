@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dein Name – Webseite</title>
+  <meta name="description" content="Kurzbeschreibung deines Angebots." />
+  <style>
+    :root { --bg:#0f0f14; --card:#171722; --txt:#f3f3f7; --muted:#b8b8c7; --acc:#8b5cf6; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt)}
+    a{color:inherit;text-decoration:none} .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:rgba(15,15,20,.85);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .brand{font-weight:800;letter-spacing:.3px}
+    nav{display:flex;gap:14px;flex-wrap:wrap} nav a{padding:10px 12px;border-radius:10px;color:var(--muted)}
+    nav a:hover{background:rgba(255,255,255,.06);color:var(--txt)}
+    .hero{padding:56px 0}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center}
+    h1{font-size:44px;line-height:1.05;margin:0 0 12px}
+    p{color:var(--muted);font-size:18px;line-height:1.6;margin:0 0 18px}
+    .btns{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:12px;font-weight:650;border:1px solid rgba(255,255,255,.12)}
+    .btn.primary{background:var(--acc);border-color:transparent;color:white}
+    .btn.primary:hover{filter:brightness(1.05)}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .section{padding:26px 0}
+    .kicker{color:var(--acc);font-weight:700;letter-spacing:.2px;margin-bottom:8px}
+    .small{font-size:14px;color:var(--muted)}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;margin-top:18px}
+    @media (max-width: 860px){
+      .hero-grid{grid-template-columns:1fr}
+      h1{font-size:36px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;">
+      <div class="brand">Dein Logo/Name</div>
+      <nav>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#impressum">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Kurz & klar</div>
+          <h1>Deine Headline – was du anbietest in 1 Satz</h1>
+          <p>Hier kommt ein kurzer Text: wer du bist, was du machst und warum man zu dir kommen soll.</p>
+          <div class="btns">
+            <a class="btn primary" href="#kontakt">Jetzt anfragen</a>
+            <a class="btn" href="https://wa.me/49DEINENUMMER" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="small" style="margin-top:10px;">Standort: Berlin • Öffnungszeiten: Mo–Sa</div>
+        </div>
+        <div class="card">
+          <div class="kicker">Highlights</div>
+          <p style="margin:0 0 10px;">✅ Schnell • ✅ Zuverlässig • ✅ Faire Preise</p>
+          <div class="grid2">
+            <div class="card">
+              <strong>Bewertung</strong><div class="small">★ 4.9/5</div>
+            </div>
+            <div class="card">
+              <strong>Antwortzeit</strong><div class="small">meist unter 24h</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="leistungen">
+      <div class="kicker">Leistungen</div>
+      <div class="grid3">
+        <div class="card"><strong>Leistung 1</strong><p class="small">Kurze Beschreibung.</p></div>
+        <div class="card"><strong>Leistung 2</strong><p class="small">Kurze Beschreibung.</p></div>
+        <div class="card"><strong>Leistung 3</strong><p class="small">Kurze Beschreibung.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="galerie">
+      <div class="kicker">Galerie</div>
+      <div class="grid3">
+        <div class="card"><div class="small">Bildplatzhalter</div><div style="height:140px"></div></div>
+        <div class="card"><div class="small">Bildplatzhalter</div><div style="height:140px"></div></div>
+        <div class="card"><div class="small">Bildplatzhalter</div><div style="height:140px"></div></div>
+      </div>
+      <div class="small" style="margin-top:8px;">(Hier kannst du später echte Bilder einfügen.)</div>
+    </section>
+
+    <section class="section" id="kontakt">
+      <div class="kicker">Kontakt</div>
+      <div class="grid2">
+        <div class="card">
+          <strong>So erreichst du mich</strong>
+          <p class="small">Telefon: +49 …<br>E-Mail: …<br>Adresse: …</p>
+          <a class="btn primary" href="mailto:deinmail@domain.de">E-Mail senden</a>
+        </div>
+        <div class="card">
+          <strong>Kurzanfrage</strong>
+          <p class="small">Schreib mir kurz per Mail oder WhatsApp – Formular kann ich auch einbauen.</p>
+          <a class="btn" href="https://wa.me/49DEINENUMMER" target="_blank" rel="noopener">WhatsApp öffnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="impressum">
+      <div class="kicker">Impressum & Datenschutz</div>
+      <div class="card">
+        <p class="small">
+          Impressum: Name/Firma, Adresse, Kontakt, USt-ID (falls vorhanden).<br>
+          Datenschutz: Standard-DSGVO-Text (je nach Tracking/Fonts/Maps).
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© <span id="y"></span> Dein Name. Alle Rechte vorbehalten.</div>
+    </footer>
+  </main>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html
